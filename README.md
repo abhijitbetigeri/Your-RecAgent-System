@@ -25,3 +25,7 @@ Built at the SF Hackathon.
 ## Blog
 
 Read the full story in [blog.md](blog.md).
+
+## Thanks
+
+Thanks to **DayDreamers** and [Ara](https://ara.so/) for sponsoring the event and providing the platform that made this project possible.

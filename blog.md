@@ -66,3 +66,7 @@ If that's you — follow along, reach out, or try it yourself.
 ---
 
 [Try the demo / view our project submission](https://ara-sf-hack.mentormates.ai/projects/17994d88-7491-42d8-b1c0-271fcf6f132d)
+
+---
+
+*Thanks to DayDreamers and [Ara](https://ara.so/) for sponsoring the event and providing the platform that brought this to life.*
